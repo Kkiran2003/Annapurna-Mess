@@ -260,6 +260,17 @@ html, body {
     margin-left: 60px;
 }
 
+.co-left-btn{
+    margin-left: 60px;
+    margin-top: 10px;
+    padding: 5px 50px;
+    background-color: #198754;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
 .co-image2 {
     margin-left: 20px;
     margin-top: -5px;
@@ -267,7 +278,176 @@ html, body {
     height: 400px;
     width: 400px;
 }
+
+co-right-text{
+    
+    margin-left: 20px;
+    margin-top: -5px;
+}
+
+.co-right-text1{
+    color: #a87f10;
+    font-size: 15px;
+    font-weight: bold;
+    margin-right: 20px;
+    margin-left: 150px;
+    margin-top: 70px;
+}
+
+.co-rght-dash{
+    color: #000000;
+    font-size: 15px;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.co-right-text2{
+    color: #198754;
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: 60px;
+    margin-top: -20px;
+}
+
+.co-right-text3{
+    color: #198754;
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: 60px;
+}
+
+.co-right-text4{
+    color: #000000;
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 110px;
+    margin-top: -20px;
+}
+
+.co-right-btn{
+    margin-left: 150px;
+    margin-top: 10px;
+    padding: 5px 50px;
+    background-color: #198754;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
 /* End CAROUSEL by Pandurang */
+
+/* Start of CSS added by Pandurang */
+.card-container {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.card {
+    width: 280px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h2 {
+    color: #333;
+}
+
+.card p {
+    color: #777;
+}
+
+.card h3 {
+    color: green;
+}
+
+.card button {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #cc5200;
+}
+/* End of CSS added by Pandurang */
+
+/* Start of CSS for Features section by Pandurang */
+
+.main-features {
+    display: flex;
+    padding: 50px 20px;
+    background-color: #f4f4f4;
+    gap: 60px; 
+    justify-content: center; 
+}
+.features {
+    background-color: #f4f4f4;
+    padding: 50px 0;
+    margin-top: 0px;
+}
+
+.features-text {
+    text-align: center;
+}
+
+.features-text p {
+    color: #777;
+    font-size: 18px;
+}
+
+.features-text h1 {
+    color: green;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.features-text p {
+    color: #777;
+    font-size: 18px;
+}
+
+.features-card{
+    width: 300px;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #0e794e;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.features-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.features-card h2 {
+    color: green;
+}
+
+.features-card p {
+    color: #777;
+}
+/* End of CSS for Features section by Pandurang */
 
 /* TABLET RESPONSIVE */
 @media (max-width: 1200px) {
