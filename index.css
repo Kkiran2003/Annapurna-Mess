@@ -1,5 +1,6 @@
 
 /* GLOBAL CSS */
+/* Start of CSS added by Kiran */
 * {
     margin: 0;
     padding: 0;
@@ -210,6 +211,64 @@ html, body {
     width: 80%;
 }
 
+/* End of CSS added by Kiran */
+
+
+/*Start CAROUSEL by Pandurang */
+.carousal {
+    background-color: #e2e6cd;
+    height: 400px;
+    width: 100%;
+    display: flex;
+}
+
+.co-text1 {
+    color: #a87f10;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 60px;
+    margin-top: 70px;
+}
+
+.co-text2 {
+    color: #198754;
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: 60px;
+    margin-top: -20px;
+}
+
+.co-text3 {
+    color: #198754;
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: 60px;
+}
+
+.co-text4 {
+    color: #000000;
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 60px;
+    margin-top: -20px;
+}
+
+.co-dash {
+    color: #000000;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 60px;
+}
+
+.co-image2 {
+    margin-left: 20px;
+    margin-top: -5px;
+    border-radius: 100%;
+    height: 400px;
+    width: 400px;
+}
+/* End CAROUSEL by Pandurang */
+
 /* TABLET RESPONSIVE */
 @media (max-width: 1200px) {
 
@@ -303,3 +362,4 @@ html, body {
         padding: 10px;
     }
 }
+
