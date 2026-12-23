@@ -217,14 +217,20 @@ html, body {
 /*Start CAROUSEL by Pandurang */
 .carousal {
     background-color: #e2e6cd;
-    height: 400px;
+    height: 70vh;
     width: 100%;
+
+}
+
+.craousal-container{
     display: flex;
+    margin: 0 auto;
+    justify-content: center;
 }
 
 .co-text1 {
     color: #a87f10;
-    font-size: 15px;
+    font-size: 1rem;
     font-weight: bold;
     margin-left: 60px;
     margin-top: 70px;
@@ -232,7 +238,7 @@ html, body {
 
 .co-text2 {
     color: #198754;
-    font-size: 40px;
+    font-size: 3rem;
     font-weight: bold;
     margin-left: 60px;
     margin-top: -20px;
@@ -240,7 +246,7 @@ html, body {
 
 .co-text3 {
     color: #198754;
-    font-size: 40px;
+    font-size: 3rem;
     font-weight: bold;
     margin-left: 60px;
 }
@@ -279,11 +285,7 @@ html, body {
     width: 400px;
 }
 
-co-right-text{
-    
-    margin-left: 20px;
-    margin-top: -5px;
-}
+
 
 .co-right-text1{
     color: #a87f10;
@@ -448,6 +450,37 @@ co-right-text{
     color: #777;
 }
 /* End of CSS for Features section by Pandurang */
+
+/* Start of CSS for banner by Pandurang */
+.banner {
+    display: flex;
+    background-color: #198754;
+    color: white;
+    padding: 50px 20px;
+    border-radius: 12px;
+    margin-left: 30px;
+    margin-right: 30px;
+    margin-bottom: 30px;
+}
+.banner-text{
+    margin-left: 50px;
+    margin-top: 20px;
+    gap: -40px;
+}
+.banner-text1 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    margin-left: 80px;  
+}
+.banner-text2 {
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-left: 70px;  
+    color: rgb(248, 255, 107);
+}
+
+/* End of CSS for banner by Pandurang */
 
 /* TABLET RESPONSIVE */
 @media (max-width: 1200px) {
