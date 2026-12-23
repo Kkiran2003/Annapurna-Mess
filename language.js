@@ -1,4 +1,4 @@
- 
+// Developed by Pandurang
 const translations = {
  
     en: {
