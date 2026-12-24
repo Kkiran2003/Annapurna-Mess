@@ -1,252 +1,152 @@
 <!-- Developed by Pratiksha -->
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Annapurna Mess - Tiffin Plans</title>
 
-    <link rel="stylesheet" href="plan.css">
-     <link rel="stylesheet" href="index.css">
-     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="plan.css" />
+    <link rel="stylesheet" href="index.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
 
     <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
 
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-</head>
-
-<body>
-
-     <!-- Start Navbar by Kiran -->
-<!-- Start of Changes in Navbar by pandurang -->
-
-   <nav class="navbar navbar-expand-lg navbar-light bg-light">
-  <div class="container-fluid">
-    <div class="logo">
-         <a class="navbar-brand" href="#">
-            <img src="assets/mess logo.png" alt="" width="160px" height="80px">
-        </a>
-        <div class="logo-text">
-            <h3>Annapurna Mess</h3>
-             <p>Homely taste, affectionate service</p>
-        </div>
-    </div>
-        <div class="search">
-        <form class="d-flex search-bar">
-                <input class="form-control me-2 " type="search" placeholder="Search" aria-label="Search">
-                <button class="btn btn-outline-success" type="submit">
-                Search
-               </button>
-            </form>
-        </div>
-     
-   
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse " id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active menu" aria-current="page" href="#">Home</a>
-        </li><li class="nav-item">
-          <a class="nav-link active menu" aria-current="page" href="#">Menu</a>
-        </li><li class="nav-item"> 
-          <a class="nav-link active menu" aria-current="page" href="plan.html">Plans</a>
-        </li><li class="nav-item">
-          <a class="nav-link active menu" aria-current="page" href="#">Feedback</a>
-        </li>
-        
-            <li class="language-box">
- 
-            <select id="languageSelect" aria-label="Choose language">
- 
-                <option value="en">English</option>
- 
-                <option value="mr">मराठी</option>
- 
-                <option value="hi">हिन्दी</option>
- 
-            </select>
-         </li>
-            <li class="">
-            <a href="register.html" class="login">
-            
-                        <div class="login-icon">
-                        <i class="fa-solid fa-circle-user"></i>
-                        </div>
-            
-                        <span data-i18n="login">Login</span>
-            
-                    </a>
-
-            </li>
-       
-      </ul>
-          
-     
-    </div>
-  </div>
-</nav>
+  <body>
+    <div id="header"></div>
     <!-- Tiffin Plans Section -->
 
     <section class="plans-section">
+      <div class="section-heading">
+        <span class="subtitle">
+          <i class="fa-solid fa-star"></i>
+          Our Special Plans
+        </span>
 
-        <div class="section-heading">
+        <h1>Choose Your Tiffin Plan</h1>
 
-            <span class="subtitle">
-                <i class="fa-solid fa-star"></i>
-                Our Special Plans
-            </span>
+        <p>
+          Delicious homemade food, made with love and served fresh every day.
+        </p>
+      </div>
 
-            <h1>Choose Your Tiffin Plan</h1>
+      <div class="plans-container">
+        <!-- Basic Plan -->
 
-            <p>
-                Delicious homemade food, made with love and served fresh every day.
-            </p>
+        <div class="plan-card">
+          <div class="plan-icon basic-icon">
+            <i class="fa-solid fa-bowl-rice"></i>
+          </div>
 
+          <span class="plan-type">BASIC PLAN</span>
+
+          <h2>One Time Meal</h2>
+
+          <h3>₹90 <small>/ day</small></h3>
+
+          <p class="plan-description">
+            Perfect for your everyday lunch or dinner.
+          </p>
+
+          <ul>
+            <li>One Fresh Meal</li>
+            <li>Homemade Vegetables & Chapati</li>
+            <li>Dal & Rice</li>
+            <li>Healthy Food</li>
+          </ul>
+
+          <button class="choose-btn">Choose Plan</button>
         </div>
 
+        <!-- Premium Plan -->
 
-        <div class="plans-container">
+        <div class="plan-card featured">
+          <div class="popular">
+            <i class="fa-solid fa-crown"></i>
+            MOST POPULAR
+          </div>
 
-            <!-- Basic Plan -->
+          <div class="plan-icon premium-icon">
+            <i class="fa-solid fa-utensils"></i>
+          </div>
 
-            <div class="plan-card">
+          <span class="plan-type">PREMIUM PLAN</span>
 
-                <div class="plan-icon basic-icon">
-                    <i class="fa-solid fa-bowl-rice"></i>
-                </div>
+          <h2>Two Time Meals</h2>
 
-                <span class="plan-type">BASIC PLAN</span>
+          <h3>₹170 <small>/ day</small></h3>
 
-                <h2>One Time Meal</h2>
+          <p class="plan-description">
+            Enjoy delicious meals throughout the day.
+          </p>
 
-                <h3>₹90 <small>/ day</small></h3>
+          <ul>
+            <li>Lunch & Dinner</li>
+            <li>Different Daily Menu</li>
+            <li>Fresh Homemade Food</li>
+            <li>Healthy & Nutritious Meals</li>
+          </ul>
 
-                <p class="plan-description">
-                    Perfect for your everyday lunch or dinner.
-                </p>
-
-                <ul>
-                    <li>One Fresh Meal</li>
-                    <li>Homemade Vegetables & Chapati</li>
-                    <li>Dal & Rice</li>
-                    <li>Healthy Food</li>
-                </ul>
-
-                <button class="choose-btn">
-                    Choose Plan
-                   
-                </button>
-
-            </div>
-
-
-            <!-- Premium Plan -->
-
-            <div class="plan-card featured">
-
-                <div class="popular">
-                    <i class="fa-solid fa-crown"></i>
-                    MOST POPULAR
-                </div>
-
-                <div class="plan-icon premium-icon">
-                    <i class="fa-solid fa-utensils"></i>
-                </div>
-
-                <span class="plan-type">PREMIUM PLAN</span>
-
-                <h2>Two Time Meals</h2>
-
-                <h3>₹170 <small>/ day</small></h3>
-
-                <p class="plan-description">
-                    Enjoy delicious meals throughout the day.
-                </p>
-
-                <ul>
-                    <li>Lunch & Dinner</li>
-                    <li>Different Daily Menu</li>
-                    <li>Fresh Homemade Food</li>
-                    <li>Healthy & Nutritious Meals</li>
-                </ul>
-
-                <button class="choose-btn">
-                    Choose Plan
-                </button>
-
-            </div>
-
-
-            <!-- Monthly Plan -->
-
-            <div class="plan-card">
-
-                <div class="plan-icon monthly-icon">
-                    <i class="fa-solid fa-calendar-check"></i>
-                </div>
-
-                <span class="plan-type">MONTHLY PLAN</span>
-
-                <h2>Monthly Subscription</h2>
-
-                <h3>₹3,500 <small>/ month</small></h3>
-
-                <p class="plan-description">
-                    An affordable option for regular meals.
-                </p>
-
-                <ul>
-                    <li>Regular Tiffin Service</li>
-                    <li>Monthly Meal Planning</li>
-                    <li>Easy Subscription</li>
-                    <li>On-Time Food Delivery</li>
-                </ul>
-
-                <button class="choose-btn">
-                    Choose Plan
-                </button>
-
-            </div>
-
+          <button class="choose-btn">Choose Plan</button>
         </div>
-<!-- plan note -->
-<p class="plan-note">
-    The above prices are for reference only. Actual prices and services will be determined by the mess.
-</p>
+
+        <!-- Monthly Plan -->
+
+        <div class="plan-card">
+          <div class="plan-icon monthly-icon">
+            <i class="fa-solid fa-calendar-check"></i>
+          </div>
+
+          <span class="plan-type">MONTHLY PLAN</span>
+
+          <h2>Monthly Subscription</h2>
+
+          <h3>₹3,500 <small>/ month</small></h3>
+
+          <p class="plan-description">
+            An affordable option for regular meals.
+          </p>
+
+          <ul>
+            <li>Regular Tiffin Service</li>
+            <li>Monthly Meal Planning</li>
+            <li>Easy Subscription</li>
+            <li>On-Time Food Delivery</li>
+          </ul>
+
+          <button class="choose-btn">Choose Plan</button>
+        </div>
+      </div>
+      <!-- plan note -->
+      <p class="plan-note">
+        The above prices are for reference only. Actual prices and services will
+        be determined by the mess.
+      </p>
     </section>
 
+    <div id="footer"></div>
 
-    <!-- Footer -->
-
-    <footer class="footer">
-
-        <div class="footer-note">
-            <i class="fa-solid fa-heart"></i>
-            Fresh Food, Homemade Taste & Happiness Every Day!
-        </div>
-
-        <div class="footer-bottom">
-            <p>© 2026 Annapurna Mess. All Rights Reserved.</p>
-        </div>
-
-    </footer>
+    <script src="script.js"></script>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="language.js"></script>
-
-</body>
+    <script src="language.js"></script>
+  </body>
 </html>
