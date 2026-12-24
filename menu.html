@@ -1,0 +1,580 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu | Annapurna Mess</title>
+
+    <!-- Menu CSS -->
+    <link rel="stylesheet" href="menu.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR START ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+
+    <div class="container-fluid">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <a class="navbar-brand" href="index.html">
+                <img src="C:\Users\HP\OneDrive\Desktop\dummy annapurna\assets\mess logo.png"
+                     alt="Annapurna Mess Logo"
+                     width="160"
+                     height="80">
+            </a>
+
+            <div class="logo-text">
+                <h3>Annapurna Mess</h3>
+                <p>Homely taste, affectionate service</p>
+            </div>
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search">
+            <form class="d-flex search-bar" action="menu.html">
+                <input class="form-control me-2"
+                       type="search"
+                       name="q"
+                       placeholder="Search food items..."
+                       aria-label="Search">
+
+                <button class="btn btn-outline-success" type="submit">
+                    Search
+                </button>
+            </form>
+        </div>
+
+        <!-- MOBILE NAVBAR BUTTON -->
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAVIGATION LINKS -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link menu" href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active menu"
+                       aria-current="page"
+                       href="menu.html">
+                        Menu
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link menu" href="plans.html">
+                        Plans
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link menu" href="feedback.html">
+                        Feedback
+                    </a>
+                </li>
+
+                <!-- LANGUAGE SELECTOR -->
+                <li class="language-box">
+
+                    <select id="languageSelect" aria-label="Choose language">
+                        <option value="en">English</option>
+                        <option value="mr">मराठी</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+
+                </li>
+
+                <!-- LOGIN -->
+                <li>
+                    <a href="register.html" class="login">
+
+                        <div class="login-icon">
+                            <i class="fa-solid fa-circle-user"></i>
+                        </div>
+
+                        <span>Login</span>
+
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- ================= NAVBAR END ================= -->
+
+
+<!-- ================= MENU HEADER START ================= -->
+
+<section class="menu-banner">
+
+    <div class="menu-banner-content">
+
+        <p class="menu-subtitle">
+            <i class="fa-solid fa-utensils"></i>
+            FRESHLY PREPARED WITH LOVE
+        </p>
+
+        <h1>Explore Our Delicious Menu</h1>
+
+        <p>
+            Enjoy delicious homemade meals prepared with fresh ingredients
+            and the authentic taste of home.
+        </p>
+
+        <div class="menu-banner-tag">
+            <i class="fa-solid fa-leaf"></i>
+            Fresh Food | Homemade Taste | Affordable Prices
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= MENU HEADER END ================= -->
+
+
+<!-- ================= MENU SECTION START ================= -->
+
+<section class="menu-section">
+
+    <div class="menu-heading">
+
+        <p>OUR SPECIALITIES</p>
+
+        <h1>Our Food Menu</h1>
+
+        <span>
+            Delicious food, made fresh every day just for you!
+        </span>
+
+    </div>
+
+
+    <!-- FOOD CARDS -->
+
+    <div class="menu-grid">
+
+
+        <!-- CARD 1 -->
+
+        <div class="food-card">
+
+            <div class="food-image">
+
+                <img src="C:\Users\HP\OneDrive\Desktop\dummy annapurna\assets\maharashtrian_thali.jpg"
+                     alt="Maharashtrian Thali">
+
+                <span class="food-category">
+                    Lunch
+                </span>
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Maharashtrian Thali</h2>
+
+                <p>
+                    A traditional meal including chapati, vegetable curry,
+                    dal, rice, salad and pickle.
+                </p>
+
+                <div class="food-bottom">
+
+                    <h3>₹90</h3>
+
+                    <button class="order-btn" type="button">
+                        Order Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 2 -->
+
+        <div class="food-card">
+
+            <div class="food-image">
+
+                <img src="C:\Users\HP\OneDrive\Desktop\dummy annapurna\assets\special_veg_thali.jpg"
+                     alt="Special Vegetable Thali">
+
+                <span class="food-category special">
+                    Special
+                </span>
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Special Vegetable Thali</h2>
+
+                <p>
+                    Two chapatis, special vegetable curry, dal,
+                    rice and fresh salad.
+                </p>
+
+                <div class="food-bottom">
+
+                    <h3>₹110</h3>
+
+                    <button class="order-btn" type="button">
+                        Order Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 3 -->
+
+        <div class="food-card">
+
+            <div class="food-image">
+
+                <img src="C:\Users\HP\OneDrive\Desktop\dummy annapurna\assets\dal rice.jpg"
+                     alt="Dal Rice">
+
+                <span class="food-category">
+                    Light Meal
+                </span>
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Dal Rice</h2>
+
+                <p>
+                    Hot and delicious dal served with steamed rice,
+                    ghee and crispy papad.
+                </p>
+
+                <div class="food-bottom">
+
+                    <h3>₹60</h3>
+
+                    <button class="order-btn" type="button">
+                        Order Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 4 -->
+
+        <div class="food-card">
+
+            <div class="food-image">
+
+                <img src="C:\Users\HP\OneDrive\Desktop\dummy annapurna\assets\poha.jpg"
+                     alt="Fresh Poha">
+
+                <span class="food-category breakfast">
+                    Breakfast
+                </span>
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Poha</h2>
+
+                <p>
+                    Fresh and tasty poha prepared with onions,
+                    peanuts and coriander.
+                </p>
+
+                <div class="food-bottom">
+
+                    <h3>₹30</h3>
+
+                    <button class="order-btn" type="button">
+                        Order Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+<!-- ================= MENU SECTION END ================= -->
+
+
+
+<!-- Start Non-Veg Menu Section -->
+
+
+            
+
+
+
+
+<section class="menu-section">
+
+    <div class="menu-heading">
+
+        <p>OUR SPECIALITIES</p>
+
+        <h1>Non-Veg Menu</h1>
+
+        <span>
+            Delicious food, made fresh every day just for you!
+        </span>
+
+    </div>
+
+
+    <!-- FOOD CARDS -->
+
+    <div class="menu-grid">
+
+
+        <!-- CARD 1 -->
+
+        <div class="food-card">
+
+            <div class="food-image">
+
+                <img src="C:\Users\HP\OneDrive\Desktop\dummy annapurna\assets\maharashtrian_thali.jpg"
+                     alt="Chicken Thali">
+
+                <span class="food-category">
+                    Lunch
+                </span>
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Chicken Thali</h2>
+
+                <p>
+                   Delicious chicken curry served with chapati, rice and salad.
+                </p>
+
+                <div class="food-bottom">
+
+                    <h3>₹180</h3>
+
+                    <button class="order-btn" type="button">
+                        Order Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 2 -->
+
+        <div class="food-card">
+
+            <div class="food-image">
+
+                <img src="C:\Users\HP\OneDrive\Desktop\dummy annapurna\assets\special_veg_thali.jpg"
+                     alt="Egg Curry">
+
+                <!-- <span class="food-category special">
+                    Special
+                </span> -->
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Egg Curry</h2>
+
+                <p>
+                    Freshly prepared spicy egg curry served with chapati and rice.
+                </p>
+
+                <div class="food-bottom">
+
+                    <h3>₹110</h3>
+
+                    <button class="order-btn" type="button">
+                        Order Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 3 -->
+
+        <div class="food-card">
+
+            <div class="food-image">
+
+                <img src="C:\Users\HP\OneDrive\Desktop\dummy annapurna\assets\dal rice.jpg"
+                     alt="Biryani">
+
+                <!-- <span class="food-category">
+                    Light Meal
+                </span> -->
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Biryani</h2>
+
+                <p>
+                   Flavorful chicken biryani prepared with aromatic spices.
+                </p>
+
+                <div class="food-bottom">
+
+                    <h3>₹120</h3>
+
+                    <button class="order-btn" type="button">
+                        Order Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 4 -->
+
+        <div class="food-card">
+
+            <div class="food-image">
+
+                <img src="C:\Users\HP\OneDrive\Desktop\dummy annapurna\assets\egg bhurji.jfif"
+                     alt="Egg Bhurji">
+
+                <!-- <span class="food-category breakfast">
+                    Breakfast
+                </span> -->
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Egg Bhurji</h2>
+
+                <p>
+                   Fresh egg bhurji cooked with onion, tomato and Indian spices.
+                </p>
+
+                <div class="food-bottom">
+
+                    <h3>₹30</h3>
+
+                    <button class="order-btn" type="button">
+                        Order Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+            
+
+       
+
+
+
+<!-- End Non-Veg Menu Section -->
+
+
+
+        
+
+<!-- ================= FOOTER START ================= -->
+
+<footer class="menu-footer">
+
+    <h3>Annapurna Mess</h3>
+
+    <p>Homely Taste, Affectionate Service</p>
+
+    <p>
+        &copy; 2026 Annapurna Mess. All Rights Reserved.
+    </p>
+
+</footer>
+
+<!-- ================= FOOTER END ================= -->
+
+
+<!-- BOOTSTRAP JAVASCRIPT -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>
