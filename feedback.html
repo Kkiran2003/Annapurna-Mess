@@ -7,7 +7,9 @@
 
 <title>Annapurna Mess - Feedback</title>
 
+
 <link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="feedback.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 
 <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -18,44 +20,73 @@
 
 <!-- NAVBAR -->
 
-<nav class="navbar navbar-expand-lg">
-<div class="container-fluid">
-
-    <a class="navbar-brand" href="index.html">
-        <div class="logo">
-            <img src="assets/mess logo.png" width="65" height="60" alt="Mess Logo">
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <div class="logo">
+         <a class="navbar-brand" href="#">
+            <img src="assets/mess logo.png" alt="" width="160px" height="80px">
+        </a>
+        <div class="logo-text">
             <h3>Annapurna Mess</h3>
+             <p>Homely taste, affectionate service</p>
         </div>
-    </a>
-
-    <button class="navbar-toggler" type="button"
-    data-bs-toggle="collapse" data-bs-target="#navbarMenu">
-        <span class="navbar-toggler-icon"></span>
+    </div>
+        <div class="search">
+        <form class="d-flex search-bar">
+                <input class="form-control me-2 " type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-success" type="submit">
+                Search
+               </button>
+            </form>
+        </div>
+     
+   
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
     </button>
 
-    <div class="collapse navbar-collapse" id="navbarMenu">
-        <ul class="navbar-nav ms-auto">
+    <div class="collapse navbar-collapse " id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active menu" aria-current="page" href="index.html">Home</a>
+        </li><li class="nav-item">
+          <a class="nav-link active menu" aria-current="page" href="#">Menu</a>
+        </li><li class="nav-item">
+          <a class="nav-link active menu" aria-current="page" href="#">Plans</a>
+        </li><li class="nav-item">
+          <a class="nav-link active menu" aria-current="page" href="feedback.html">Feedback</a>
+        </li>
+        
+            <li class="language-box">
+ 
+            <select id="languageSelect" aria-label="Choose language">
+ 
+                <option value="en">English</option>
+ 
+                <option value="mr">मराठी</option>
+ 
+                <option value="hi">हिन्दी</option>
+ 
+            </select>
+         </li>
+            <li class="">
+            <a href="register.html" class="login">
+            
+                        <div class="login-icon">
+                        <i class="fa-solid fa-circle-user"></i>
+                        </div>
+            
+                        <span data-i18n="login">Login</span>
+            
+                    </a>
 
-            <li class="nav-item">
-                <a class="nav-link" href="index.html">Home</a>
             </li>
-
-            <li class="nav-item">
-                <a class="nav-link" href="menu.html">Menu</a>
-            </li>
-
-            <li class="nav-item">
-                <a class="nav-link" href="plans.html">Plans</a>
-            </li>
-
-            <li class="nav-item">
-                <a class="nav-link active" href="feedback.html">Feedback</a>
-            </li>
-
-        </ul>
+       
+      </ul>
+          
+     
     </div>
-
-</div>
+  </div>
 </nav>
 
 
@@ -235,238 +266,12 @@ function submitFeedback(event) {
 </script>
 
 
-<!-- CSS AT THE END -->
-
-<style>
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
 
 
-    background:
-    linear-gradient(
-        rgba(42, 30, 18, 0.65),
-        rgba(42, 30, 18, 0.65)
-    ),
-    linear-gradient(135deg,
-        #d8bd91,
-        #8b6745,
-        #e7d2ad,
-        #705238
-    );
-
-    background-size: cover;
-    background-attachment: fixed;
-    min-height: 100vh;
-}
 
 
-/* NAVBAR */
-
-.navbar {
-    background: #fffaf0;
-    padding: 12px 25px;
-    box-shadow: 0 3px 12px #0003;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.logo h3 {
-    color: #145c3a;
-    margin: 0;
-    font-weight: bold;
-    font-size: 23px;
-}
-
-.navbar-nav .nav-link {
-    color: #333;
-    font-weight: 600;
-    margin: 0 10px;
-}
-
-.navbar-nav .nav-link:hover,
-.navbar-nav .nav-link.active {
-    color: #16834e;
-}
 
 
-/* FEEDBACK SECTION */
-
-.feedback-section {
-    padding: 65px 15px;
-}
-
-.feedback-container {
-    max-width: 650px;
-    margin: auto;
-
-    background: #fffaf0;
-
-    padding: 40px;
-
-    border-radius: 18px;
-
-    box-shadow: 0 10px 35px #0005;
-
-    border-top: 6px solid #b88646;
-}
-
-.feedback-container h1 {
-    text-align: center;
-    color: #145c3a;
-    font-size: 30px;
-    font-weight: bold;
-}
-
-.subtitle {
-    text-align: center;
-    color: #777;
-    margin-bottom: 30px;
-    line-height: 1.7;
-}
-
-
-/* FORM */
-
-.form-label {
-    font-weight: bold;
-    color: #333;
-    margin-bottom: 8px;
-}
-
-.form-control {
-    padding: 13px;
-    border-radius: 9px;
-    margin-bottom: 18px;
-    border: 1px solid #d6c4a9;
-}
-
-.form-control:focus {
-    border-color: #16834e;
-    box-shadow: 0 0 5px #16834e55;
-}
-
-textarea.form-control {
-    height: 130px;
-    resize: vertical;
-}
-
-#charCount {
-    text-align: right;
-    color: #777;
-    font-size: 13px;
-    margin-top: -12px;
-}
-
-
-/* STAR RATING */
-
-.rating-section {
-    margin-top: 30px;
-    padding: 20px;
-    background: #f3e8d5;
-    border-radius: 12px;
-    text-align: center;
-}
-
-.rating-title {
-    font-weight: bold;
-    color: #333;
-    font-size: 18px;
-}
-
-.stars {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin: 15px 0;
-}
-
-.stars span {
-    font-size: 42px;
-    color: #ccc;
-    cursor: pointer;
-    transition: 0.2s;
-}
-
-.stars span:hover {
-    transform: scale(1.15);
-}
-
-.stars span.active {
-    color: #ffb400;
-}
-
-#ratingText {
-    color: #16834e;
-    font-weight: bold;
-    margin-bottom: 5px;
-}
-
-
-/* SUBMIT BUTTON */
-
-.submit-btn {
-    width: 100%;
-    background: #145c3a;
-    color: white;
-    padding: 14px;
-    border: none;
-    border-radius: 9px;
-    font-size: 17px;
-    font-weight: bold;
-    margin-top: 20px;
-    transition: 0.3s;
-}
-
-.submit-btn:hover {
-    background: #218653;
-    transform: translateY(-2px);
-}
-
-
-/* SUCCESS MESSAGE */
-
-#message {
-    text-align: center;
-    margin-top: 20px;
-    font-weight: bold;
-    color: #16834e;
-}
-
-
-/* MOBILE RESPONSIVE */
-
-@media(max-width: 576px) {
-
-    .feedback-container {
-        padding: 25px 18px;
-    }
-
-    .stars span {
-        font-size: 34px;
-    }
-
-    .feedback-container h1 {
-        font-size: 25px;
-    }
-
-    .feedback-section {
-        padding: 35px 15px;
-    }
-
-}
-
-</style>
 
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
