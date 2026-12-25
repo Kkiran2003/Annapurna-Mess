@@ -715,7 +715,10 @@ html, body {
     }
 
     .food-details p {
-        min-height: auto;
+        min-height: 3.5rem;
+    }
+    .menu-title {
+   height : 200px;
     }
 
 }
