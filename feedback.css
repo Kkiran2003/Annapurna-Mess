@@ -1,0 +1,167 @@
+
+/* FEEDBACK SECTION */
+
+.feedback-section {
+    padding: 65px 15px;
+}
+
+.feedback-container {
+    max-width: 650px;
+    margin: auto;
+
+    background: #fffaf0;
+
+    padding: 40px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px #0005;
+
+    border-top: 6px solid #b88646;
+}
+
+.feedback-container h1 {
+    text-align: center;
+    color: #145c3a;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+
+/* FORM */
+
+.form-label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    padding: 13px;
+    border-radius: 9px;
+    margin-bottom: 18px;
+    border: 1px solid #d6c4a9;
+}
+
+.form-control:focus {
+    border-color: #16834e;
+    box-shadow: 0 0 5px #16834e55;
+}
+
+textarea.form-control {
+    height: 130px;
+    resize: vertical;
+}
+
+#charCount {
+    text-align: right;
+    color: #777;
+    font-size: 13px;
+    margin-top: -12px;
+}
+
+
+/* STAR RATING */
+
+.rating-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f3e8d5;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.rating-title {
+    font-weight: bold;
+    color: #333;
+    font-size: 18px;
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.stars span {
+    font-size: 42px;
+    color: #ccc;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.stars span:hover {
+    transform: scale(1.15);
+}
+
+.stars span.active {
+    color: #ffb400;
+}
+
+#ratingText {
+    color: #16834e;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+
+/* SUBMIT BUTTON */
+
+.submit-btn {
+    width: 100%;
+    background: #145c3a;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #218653;
+    transform: translateY(-2px);
+}
+
+
+/* SUCCESS MESSAGE */
+
+#message {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #16834e;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 576px) {
+
+    .feedback-container {
+        padding: 25px 18px;
+    }
+
+    .stars span {
+        font-size: 34px;
+    }
+
+    .feedback-container h1 {
+        font-size: 25px;
+    }
+
+    .feedback-section {
+        padding: 35px 15px;
+    }
+
+}

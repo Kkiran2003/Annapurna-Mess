@@ -9,6 +9,8 @@
 <a href="index.html">Home</a>
     <!-- Menu CSS -->
     <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="index.css">
+    
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
@@ -21,119 +23,7 @@
 
 <body>
 
-<!-- ================= NAVBAR START ================= -->
-
-<nav class="navbar navbar-expand-lg navbar-light bg-light">
-
-    <div class="container-fluid">
-
-        <!-- LOGO -->
-        <div class="logo">
-            <a class="navbar-brand" href="index.html">
-                <img src="assets\mess logo.png"
-                     alt="Annapurna Mess Logo"
-                     width="160"
-                     height="80">
-            </a>
-
-            <div class="logo-text">
-                <h3>Annapurna Mess</h3>
-                <p>Homely taste, affectionate service</p>
-            </div>
-        </div>
-
-        <!-- SEARCH BAR -->
-        <div class="search">
-            <form class="d-flex search-bar" action="menu.html">
-                <input class="form-control me-2"
-                       type="search"
-                       name="q"
-                       placeholder="Search food items..."
-                       aria-label="Search">
-
-                <button class="btn btn-outline-success" type="submit">
-                    Search
-                </button>
-            </form>
-        </div>
-
-        <!-- MOBILE NAVBAR BUTTON -->
-        <button class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent"
-                aria-controls="navbarSupportedContent"
-                aria-expanded="false"
-                aria-label="Toggle navigation">
-
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <!-- NAVIGATION LINKS -->
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-
-                <li class="nav-item">
-                    <a class="nav-link menu" href="index.html">
-                        Home
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link active menu"
-                       aria-current="page"
-                       href="menu.html">
-                        Menu
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link menu" href="plans.html">
-                        Plans
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link menu" href="feedback.html">
-                        Feedback
-                    </a>
-                </li>
-
-                <!-- LANGUAGE SELECTOR -->
-                <li class="language-box">
-
-                    <select id="languageSelect" aria-label="Choose language">
-                        <option value="en">English</option>
-                        <option value="mr">मराठी</option>
-                        <option value="hi">हिन्दी</option>
-                    </select>
-
-                </li>
-
-                <!-- LOGIN -->
-                <li>
-                    <a href="register.html" class="login">
-
-                        <div class="login-icon">
-                            <i class="fa-solid fa-circle-user"></i>
-                        </div>
-
-                        <span>Login</span>
-
-                    </a>
-                </li>
-
-            </ul>
-
-        </div>
-
-    </div>
-
-</nav>
-
-<!-- ================= NAVBAR END ================= -->
-
+<div id="header"></div>
 
 <!-- ================= MENU HEADER START ================= -->
 
@@ -544,37 +434,14 @@
 </section>
             
 
-       
-
-
-
 <!-- End Non-Veg Menu Section -->
+<div id="footer"></div>
 
-
-
-        
-
-<!-- ================= FOOTER START ================= -->
-
-<footer class="menu-footer">
-
-    <h3>Annapurna Mess</h3>
-
-    <p>Homely Taste, Affectionate Service</p>
-
-    <p>
-        &copy; 2026 Annapurna Mess. All Rights Reserved.
-    </p>
-
-</footer>
-
-<!-- ================= FOOTER END ================= -->
-
+<script src="script.js"></script>
 
 <!-- BOOTSTRAP JAVASCRIPT -->
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js">
-</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
