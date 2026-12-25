@@ -1,0 +1,476 @@
+<!-- Start feedback page by Avadhut  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Annapurna Mess - Feedback</title>
+
+<link rel="stylesheet" href="index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+<link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg">
+<div class="container-fluid">
+
+    <a class="navbar-brand" href="index.html">
+        <div class="logo">
+            <img src="assets/mess logo.png" width="65" height="60" alt="Mess Logo">
+            <h3>Annapurna Mess</h3>
+        </div>
+    </a>
+
+    <button class="navbar-toggler" type="button"
+    data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto">
+
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="menu.html">Menu</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="plans.html">Plans</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link active" href="feedback.html">Feedback</a>
+            </li>
+
+        </ul>
+    </div>
+
+</div>
+</nav>
+
+
+<!-- FEEDBACK SECTION -->
+
+<section class="feedback-section">
+
+<div class="feedback-container">
+
+    <h1>Customer Feedback</h1>
+
+    <p class="subtitle">
+        Your Opinion Matters To Us!
+        <br>
+        Help Us Improve Our Food and Service.
+    </p>
+
+    <form onsubmit="submitFeedback(event)">
+
+        <!-- CUSTOMER NAME -->
+
+        <label class="form-label">Customer Name</label>
+
+        <input type="text"
+        id="name"
+        class="form-control"
+        placeholder="Enter your full name"
+        required>
+
+
+        <!-- FEEDBACK MESSAGE -->
+
+        <label class="form-label">Write Your Feedback Message</label>
+
+        <textarea
+        id="feedback"
+        class="form-control"
+        maxlength="500"
+        placeholder="Write your feedback message here..."
+        required></textarea>
+
+        <p id="charCount">0 / 500 Characters</p>
+
+
+        <!-- STAR RATING AT LAST -->
+
+        <div class="rating-section">
+
+            <p class="rating-title">
+                Rate Your Experience
+            </p>
+
+            <div class="stars">
+
+                <span onclick="selectRating(1)">★</span>
+                <span onclick="selectRating(2)">★</span>
+                <span onclick="selectRating(3)">★</span>
+                <span onclick="selectRating(4)">★</span>
+                <span onclick="selectRating(5)">★</span>
+
+            </div>
+
+            <p id="ratingText">
+                Please Select Your Rating
+            </p>
+
+        </div>
+
+
+        <!-- SUBMIT BUTTON -->
+
+        <button type="submit" class="submit-btn">
+            Submit Feedback
+        </button>
+
+    </form>
+
+    <div id="message"></div>
+
+</div>
+
+</section>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+let rating = 0;
+
+// STAR RATING
+
+function selectRating(value) {
+
+    rating = value;
+
+    let stars = document.querySelectorAll(".stars span");
+
+    stars.forEach((star, index) => {
+
+        if(index < value) {
+            star.classList.add("active");
+        }
+        else {
+            star.classList.remove("active");
+        }
+
+    });
+
+    let ratingNames = [
+        "",
+        "Very Poor",
+        "Poor",
+        "Average",
+        "Good",
+        "Excellent"
+    ];
+
+    document.getElementById("ratingText").innerText =
+        ratingNames[value];
+
+}
+
+
+// CHARACTER COUNTER
+
+let feedback = document.getElementById("feedback");
+
+feedback.addEventListener("input", function() {
+
+    document.getElementById("charCount").innerText =
+        feedback.value.length + " / 500 Characters";
+
+});
+
+
+// SUBMIT FEEDBACK
+
+function submitFeedback(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("name").value.trim();
+
+    let userFeedback = feedback.value.trim();
+
+    if(rating === 0) {
+        alert("Please select your star rating!");
+        return;
+    }
+
+    if(name === "" || userFeedback === "") {
+        alert("Please enter your name and feedback!");
+        return;
+    }
+
+    document.getElementById("message").innerText =
+        "Thank You " + name +
+        "! Your feedback submitted successfully.";
+
+    document.querySelector("form").reset();
+
+    rating = 0;
+
+    document.querySelectorAll(".stars span").forEach(star => {
+        star.classList.remove("active");
+    });
+
+    document.getElementById("ratingText").innerText =
+        "Please Select Your Rating";
+
+    document.getElementById("charCount").innerText =
+        "0 / 500 Characters";
+
+}
+
+</script>
+
+
+<!-- CSS AT THE END -->
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+
+    background:
+    linear-gradient(
+        rgba(42, 30, 18, 0.65),
+        rgba(42, 30, 18, 0.65)
+    ),
+    linear-gradient(135deg,
+        #d8bd91,
+        #8b6745,
+        #e7d2ad,
+        #705238
+    );
+
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    background: #fffaf0;
+    padding: 12px 25px;
+    box-shadow: 0 3px 12px #0003;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h3 {
+    color: #145c3a;
+    margin: 0;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+.navbar-nav .nav-link {
+    color: #333;
+    font-weight: 600;
+    margin: 0 10px;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #16834e;
+}
+
+
+/* FEEDBACK SECTION */
+
+.feedback-section {
+    padding: 65px 15px;
+}
+
+.feedback-container {
+    max-width: 650px;
+    margin: auto;
+
+    background: #fffaf0;
+
+    padding: 40px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px #0005;
+
+    border-top: 6px solid #b88646;
+}
+
+.feedback-container h1 {
+    text-align: center;
+    color: #145c3a;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+
+/* FORM */
+
+.form-label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    padding: 13px;
+    border-radius: 9px;
+    margin-bottom: 18px;
+    border: 1px solid #d6c4a9;
+}
+
+.form-control:focus {
+    border-color: #16834e;
+    box-shadow: 0 0 5px #16834e55;
+}
+
+textarea.form-control {
+    height: 130px;
+    resize: vertical;
+}
+
+#charCount {
+    text-align: right;
+    color: #777;
+    font-size: 13px;
+    margin-top: -12px;
+}
+
+
+/* STAR RATING */
+
+.rating-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f3e8d5;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.rating-title {
+    font-weight: bold;
+    color: #333;
+    font-size: 18px;
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.stars span {
+    font-size: 42px;
+    color: #ccc;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.stars span:hover {
+    transform: scale(1.15);
+}
+
+.stars span.active {
+    color: #ffb400;
+}
+
+#ratingText {
+    color: #16834e;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+
+/* SUBMIT BUTTON */
+
+.submit-btn {
+    width: 100%;
+    background: #145c3a;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #218653;
+    transform: translateY(-2px);
+}
+
+
+/* SUCCESS MESSAGE */
+
+#message {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #16834e;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 576px) {
+
+    .feedback-container {
+        padding: 25px 18px;
+    }
+
+    .stars span {
+        font-size: 34px;
+    }
+
+    .feedback-container h1 {
+        font-size: 25px;
+    }
+
+    .feedback-section {
+        padding: 35px 15px;
+    }
+
+}
+
+</style>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+<!-- End feedback page by Avadhut -->
