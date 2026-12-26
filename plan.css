@@ -358,6 +358,72 @@ body {
     margin-top: 25px;
     font-size: 13px;
 }
+
+
+/* Plan Category Boxes */
+
+.plan-category {
+    width: 100%;
+    height: 100px;
+    border: 1px solid #aaa;
+    border-radius: 18px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 1px;
+}
+
+/* Veg and Non Veg Buttons */
+
+.plan-filter {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.filter-btn {
+    padding: 8px 30px;
+    border: 1px solid #777;
+    border-radius: 25px;
+    background: white;
+    cursor: pointer;
+    text-decoration: none;
+    color: black;
+}
+
+.filter-btn:hover {
+    background: #198754;
+    color: white;
+}
+
+/* Plan Cards Layout */
+
+.plans-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 900px) {
+    .plans-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .plans-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
 /* =================================
    FOOTER
 ================================= */
