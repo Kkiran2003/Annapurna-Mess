@@ -18,22 +18,17 @@
         </div>
 
         <!-- SEARCH -->
-        <div class="search">
+<div class="search">
+    <form class="d-flex search-bar position-relative" id="searchForm">
+        <input class="form-control me-2" id="searchInput" type="search"
+            placeholder="Search" aria-label="Search" autocomplete="off">
 
-            <form class="d-flex search-bar">
+        <button class="btn btn-outline-success" type="submit">Search</button>
 
-                <input class="form-control me-2"
-                    type="search"
-                    placeholder="Search"
-                    aria-label="Search">
-
-                <button class="btn btn-outline-success" type="submit">
-                    Search
-                </button>
-
-            </form>
-
-        </div>
+        <div class="list-group position-absolute top-100 start-0 w-100 shadow"
+            id="searchResults" style="z-index:1050; max-height:300px; overflow-y:auto;"></div>
+    </form>
+</div>
 
         <!-- TOGGLE BUTTON -->
         <button class="navbar-toggler"
@@ -73,7 +68,7 @@
             </select>
          </li>
             <li class="">
-            <a href="register.html" class="login">
+            <a href="login.html" class="login">
             
                         <div class="login-icon">
                             <i class="fa-solid fa-circle-user"></i>

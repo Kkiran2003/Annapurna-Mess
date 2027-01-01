@@ -1,0 +1,84 @@
+:root {
+  --green: #14533a;
+  --cream: #fbf6ec;
+  --turmeric: #e2a93b;
+  --red: #9e1b14;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: #4a4a40;
+  font-family: "Mukta", sans-serif;
+  line-height: 1.4;
+}
+
+.wrap { max-width: 1148px; margin: 0 auto; padding: 48px 24px; }
+
+header { background: var(--green); color: #fff; }
+.hero { display: flex; flex-wrap: wrap; align-items: center; gap: 40px; font-size: 20px; }
+.hero > div { flex: 1 1 320px; }
+.brand { margin: 0; color: #f4c96b; font-size: 22px; font-weight: 600; }
+h1 { margin: 8px 0 16px; font-size: clamp(34px, 6vw, 52px); line-height: 1.15; }
+.hero img {
+  width: 400px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 8px solid var(--turmeric);
+  border-radius: 50%;
+}
+
+h2 { margin: 0; color: var(--green); font-size: 32px; }
+.plans { margin-bottom: 48px; }
+.plans > p { margin: 4px 0 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px;
+  background: #fff;
+  border: 2px solid #e6dcc6;
+  border-radius: 16px;
+}
+.premium .card { border-color: var(--turmeric); }
+.card h3 { margin: 0; color: var(--green); font-size: 24px; }
+.card p { margin: 0; }
+.card .time { color: var(--red); font-weight: 600; }
+.card .price { margin: 8px 0; color: var(--green); font-size: 40px; font-weight: 700; }
+
+button {
+  min-height: 48px;
+  border: 2px solid var(--green);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--green);
+  font: 600 16px "Mukta", sans-serif;
+  cursor: pointer;
+}
+.premium button,
+button:hover,
+button[aria-pressed="true"] { background: var(--green); color: #fff; }
+button:focus-visible { outline: 3px solid var(--turmeric); outline-offset: 3px; }
+.card.selected { box-shadow: 0 0 0 4px var(--green); }
+
+#details { padding: 24px; background: #f6e7c4; border-radius: 12px; color: #3a2a05; }
+#result { font-size: 20px; font-weight: 600; }
+
+.Subs{
+    font-size: 30px;
+    font-weight: 600;
+    BORDER: 2px SOLID WHITE ;
+    PADDING: 10PX;
+    BORDER-RADIUS: 70PX;
+    WIDTH: 400PX;
+    text-align: center;
+}
+
+.Subs1{
+    color: red
+}

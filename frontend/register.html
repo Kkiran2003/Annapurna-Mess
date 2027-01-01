@@ -1,0 +1,75 @@
+<!-- Developed by Pandurang -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+<div class="register-container">
+
+    <div class="register-header">
+        <h2 data-i18n="title">Create Account</h2>
+        <p data-i18n="subtitle">Register to get started</p>
+
+        <select id="language" aria-label="Language">
+            <option value="en">English</option>
+            <option value="mr">मराठी</option>
+            <option value="hi">हिन्दी</option>
+        </select>
+    </div>
+
+    <form id="registerForm">
+
+        <label for="fullname" data-i18n="fullname">Full Name</label>
+        <input type="text" id="fullname" data-placeholder="fullnamePlaceholder"
+            placeholder="Enter your full name" required>
+
+<label for="gender" data-i18n="gender">Gender</label>
+<select id="gender" name="gender" required>
+    <option value="" data-i18n="selectGender" selected disabled>Select gender</option>
+    <option value="male" data-i18n="male">Male</option>
+    <option value="female" data-i18n="female">Female</option>
+    <option value="other" data-i18n="other">Other</option>
+</select>
+
+        <label for="mobile" data-i18n="mobile">Mobile Number</label>
+        <input type="tel" id="mobile" data-placeholder="mobilePlaceholder"
+            placeholder="10 digit mobile number"
+            maxlength="10" inputmode="numeric" required>
+
+        <label for="aadhaar" data-i18n="aadhaar">Aadhaar Card Number (Optional)</label>
+        <input type="password" id="aadhaar" data-placeholder="aadhaarPlaceholder"
+            placeholder="Enter 12 digit Aadhaar number"
+            maxlength="12" inputmode="numeric" autocomplete="off">
+
+        <label for="email" data-i18n="email">Email Address</label>
+        <input type="email" id="email" data-placeholder="emailPlaceholder"
+            placeholder="Enter your email" required>
+
+        <label for="password" data-i18n="password">Password</label>
+        <input type="password" id="password" data-placeholder="passwordPlaceholder"
+            placeholder="Create password" minlength="8" autocomplete="new-password" required>
+
+        <label for="confirmPassword" data-i18n="confirm">Confirm Password</label>
+        <input type="password" id="confirmPassword" data-placeholder="confirmPlaceholder"
+            placeholder="Confirm password" autocomplete="new-password" required>
+
+        <p id="formStatus" aria-live="polite"></p>
+
+        <button type="submit" id="registerBtn" data-i18n="register">Register</button>
+
+        <p class="login-text">
+            <span data-i18n="already">Already have an account?</span>
+            <a href="login.html" data-i18n="login">Login</a>
+        </p>
+
+    </form>
+</div>
+
+<script type="module" src="register.js"></script>
+</body>
+</html>

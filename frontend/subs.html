@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annapurna Mess - Subscription Plans</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="subs.css">
+
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <div>
+        <p class="Subs">SUBSCRIPTION PLANS</p>
+        <p class="brand">Annapurna Mess</p>
+        <h1>Home-style meals, every day of your month</h1>
+        <p>Every plate has 2 types of bhaji, unlimited roti and unlimited rice.</p>
+      </div>
+      <img src="assets\Food Img1.jpg" alt="Steel thali with roti, rice, dal and bhaji">
+      
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="plans base">
+      <h2>Base plans</h2>
+      <p>Daily thali for one month.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Morning Base</h3>
+          <p class="time">8 AM to 2 PM</p>
+          <p>1 meal daily for 30 days</p>
+          <p class="price">₹1,700</p>
+          <button type="button" data-plan="Morning Base Plan" data-price="1700" aria-pressed="false">Subscribe</button>
+        </article>
+        <article class="card">
+          <h3>Evening Base</h3>
+          <p class="time">6 PM to 11 PM</p>
+          <p>1 meal daily for 30 days</p>
+          <p class="price">₹1,700</p>
+          <button type="button" data-plan="Evening Base Plan" data-price="1700" aria-pressed="false">Subscribe</button>
+        </article>
+        <article class="card">
+          <h3>Full Day Base</h3>
+          <p class="time">Morning and evening</p>
+          <p>2 meals daily for 30 days</p>
+          <p class="price">₹3,200</p>
+          <button type="button" data-plan="Full Day Base Plan" data-price="3200" aria-pressed="false">Subscribe</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="plans premium">
+      <h2>Premium plans</h2>
+      <p class="Subs1">The daily thali, with non-veg every Tuesday.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Morning Premium</h3>
+          <p class="time">8 AM to 2 PM</p>
+          <p>1 meal daily for 30 days</p>
+          <p class="price">₹1,700</p>
+          <button type="button" data-plan="Morning Premium Plan" data-price="1700" aria-pressed="false">Subscribe</button>
+        </article>
+        <article class="card">
+          <h3>Evening Premium</h3>
+          <p class="time">6 PM to 11 PM</p>
+          <p>1 meal daily for 30 days</p>
+          <p class="price">₹1,700</p>
+          <button type="button" data-plan="Evening Premium Plan" data-price="1700" aria-pressed="false">Subscribe</button>
+        </article>
+        <article class="card">
+          <h3>Full Day Premium</h3>
+          <p class="time">Morning and evening</p>
+          <p>2 meals daily for 30 days</p>
+          <p class="price">₹3,200</p>
+          <button type="button" data-plan="Full Day Premium Plan" data-price="3200" aria-pressed="false">Subscribe</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Your selection</h2>
+      <p id="result" aria-live="polite">Please choose a plan.</p>
+      <p><small>Subscription plans run continuously. Skip days are not allowed.</small></p>
+    </section>
+  </main>
+
+
+  <script src="subs.js"></script>
+</body>
+</html>
