@@ -174,7 +174,7 @@
 
     border-radius: 12px;
 
-    box-shadow: 0 3px 12px rgba(180, 83, 9, 0.06);
+    box-shadow: 0 3px 12px rgba(6, 132, 23, 0.06);
 
     color: #444;
 
@@ -197,7 +197,7 @@
 
 .detail-item i {
 
-    color: #b45309;
+    color: #064210;
 
     font-size: 21px;
 
@@ -230,7 +230,7 @@
 
 .feedback-form h1 {
 
-    color: #b45309;
+    color: #08692d;
 
     font-size: 36px;
 
@@ -366,7 +366,7 @@
 
     width: 100%;
 
-    background: #b45309;
+    background: #08692d;
 
     color: white;
 
@@ -386,7 +386,7 @@
 
 .submit-btn:hover {
 
-    background: #873c05;
+    background: #032e10;
 
 }
 
