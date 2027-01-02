@@ -1,167 +1,529 @@
 
-/* FEEDBACK SECTION */
+/* ==============================
+   MAIN FEEDBACK SECTION
+============================== */
+
 
 .feedback-section {
-    padding: 65px 15px;
+
+    padding: 20px 2%;
+
+    background: #fff8f0;
 }
 
 .feedback-container {
-    max-width: 650px;
+
+    max-width: 1450px;
+
     margin: auto;
 
-    background: #fffaf0;
+    display: grid;
 
-    padding: 40px;
+    grid-template-columns: 0.9fr 1.1fr;
 
-    border-radius: 18px;
+    gap: 20px;
 
-    box-shadow: 0 10px 35px #0005;
+    align-items: stretch;
 
-    border-top: 6px solid #b88646;
 }
 
-.feedback-container h1 {
-    text-align: center;
-    color: #145c3a;
+
+/* ==============================
+   LEFT SIDE LOGO SECTION
+============================== */
+
+
+
+
+/* ==============================
+   BLUR BACKGROUND
+============================== */
+
+.logo-section::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: -15px;
+
+    background-image: url("assets/mess%20logo.png");
+
+    background-repeat: no-repeat;
+
+    background-position: center;
+
+    background-size: cover;
+
+    filter: blur(10px);
+
+    opacity: 0.45;
+
+    z-index: 0;
+
+}
+
+
+/* LIGHT OVERLAY */
+
+.logo-section::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(255, 248, 240, 0.35);
+
+    z-index: 0;
+
+}
+
+
+/* ==============================
+   ORIGINAL LOGO
+============================== */
+
+.logo-image {
+
+    position: relative;
+
+    z-index: 1;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+
+}
+
+.logo-image img {
+
+    width: 280px;
+
+    height: 220px;
+
+    object-fit: contain;
+
+}
+
+
+/* ==============================
+   MESS TITLE
+============================== */
+
+.mess-title {
+
+    position: relative;
+
+    z-index: 1;
+
+    color:green;
+
     font-size: 30px;
+
     font-weight: bold;
+
+    text-align: center;
+
+    margin-bottom: 28px;
+
+}
+
+
+/* ==============================
+   MESS DETAILS
+============================== */
+
+.mess-details {
+
+    position: relative;
+
+    z-index: 1;
+
+    width: 100%;
+
+}
+
+
+/* CONTACT CARDS */
+
+.detail-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    width: 100%;
+
+    min-height: 70px;
+
+    padding: 15px 22px;
+
+    margin-bottom: 13px;
+
+    background: rgba(255, 250, 243, 0.95);
+
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(180, 83, 9, 0.06);
+
+    color: #444;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+
+}
+
+.detail-item:hover {
+
+    background: #fff0dd;
+
+    transform: translateY(-3px);
+
+}
+
+
+/* ICONS */
+
+.detail-item i {
+
+    color: #b45309;
+
+    font-size: 21px;
+
+    width: 25px;
+
+    min-width: 25px;
+
+    text-align: center;
+
+}
+
+
+/* ==============================
+   RIGHT SIDE FEEDBACK FORM
+============================== */
+
+.feedback-form {
+
+    position: relative;
+
+    background: white;
+
+    padding: 40px 45px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+
+}
+
+.feedback-form h1 {
+
+    color: #b45309;
+
+    font-size: 36px;
+
+    font-weight: bold;
+
+    margin-bottom: 12px;
+
 }
 
 .subtitle {
-    text-align: center;
-    color: #777;
+
+    color: #666;
+
     margin-bottom: 30px;
+
     line-height: 1.7;
+
+    font-size: 16px;
+
 }
 
 
-/* FORM */
+/* FORM LABEL */
 
-.form-label {
-    font-weight: bold;
-    color: #333;
-    margin-bottom: 8px;
+.feedback-form .form-label {
+
+    font-weight: 600;
+
+    margin-top: 15px;
+
 }
 
-.form-control {
-    padding: 13px;
-    border-radius: 9px;
-    margin-bottom: 18px;
-    border: 1px solid #d6c4a9;
+
+/* INPUT */
+
+.feedback-form .form-control {
+
+    padding: 11px 13px;
+
+    border-radius: 7px;
+
 }
 
-.form-control:focus {
-    border-color: #16834e;
-    box-shadow: 0 0 5px #16834e55;
+
+/* TEXTAREA */
+
+.feedback-form textarea {
+
+    height: 150px;
+
+    resize: none;
+
 }
 
-textarea.form-control {
-    height: 130px;
-    resize: vertical;
-}
+
+/* CHARACTER COUNTER */
 
 #charCount {
+
     text-align: right;
-    color: #777;
+
     font-size: 13px;
-    margin-top: -12px;
+
+    color: gray;
+
+    margin-top: 5px;
+
 }
 
 
-/* STAR RATING */
+/* ==============================
+   STAR RATING
+============================== */
 
 .rating-section {
-    margin-top: 30px;
-    padding: 20px;
-    background: #f3e8d5;
-    border-radius: 12px;
+
+    margin: 25px 0;
+
     text-align: center;
+
 }
 
 .rating-title {
-    font-weight: bold;
-    color: #333;
-    font-size: 18px;
-}
 
-.stars {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin: 15px 0;
+    font-weight: bold;
+
+    font-size: 19px;
+
 }
 
 .stars span {
-    font-size: 42px;
+
+    font-size: 40px;
+
     color: #ccc;
+
     cursor: pointer;
-    transition: 0.2s;
+
+    transition: 0.3s;
+
+    padding: 3px;
+
 }
 
 .stars span:hover {
-    transform: scale(1.15);
+
+    color: #ffb400;
+
 }
 
 .stars span.active {
+
     color: #ffb400;
+
 }
 
 #ratingText {
-    color: #16834e;
-    font-weight: bold;
-    margin-bottom: 5px;
+
+    margin-top: 8px;
+
+    color: #b45309;
+
+    font-weight: 600;
+
 }
 
 
-/* SUBMIT BUTTON */
+/* ==============================
+   SUBMIT BUTTON
+============================== */
 
 .submit-btn {
+
     width: 100%;
-    background: #145c3a;
+
+    background: #b45309;
+
     color: white;
-    padding: 14px;
+
     border: none;
-    border-radius: 9px;
-    font-size: 17px;
+
+    padding: 14px;
+
+    border-radius: 8px;
+
+    font-size: 18px;
+
     font-weight: bold;
-    margin-top: 20px;
+
     transition: 0.3s;
+
 }
 
 .submit-btn:hover {
-    background: #218653;
-    transform: translateY(-2px);
+
+    background: #873c05;
+
 }
 
 
-/* SUCCESS MESSAGE */
+/* ==============================
+   SUCCESS MESSAGE
+============================== */
 
 #message {
-    text-align: center;
-    margin-top: 20px;
+
+    color: green;
+
     font-weight: bold;
-    color: #16834e;
+
+    text-align: center;
+
+    margin-top: 18px;
+
 }
 
 
-/* MOBILE RESPONSIVE */
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
 
-@media(max-width: 576px) {
+@media (max-width: 900px) {
 
     .feedback-container {
-        padding: 25px 18px;
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+
+    }
+
+    .logo-section {
+
+        min-height: 600px;
+
+    }
+
+    .feedback-form {
+
+        padding: 30px;
+
+    }
+
+}
+
+
+/* ==============================
+   MOBILE SCREEN
+============================== */
+
+@media (max-width: 768px) {
+
+    .feedback-section {
+
+        padding: 25px 4%;
+
+    }
+
+    .logo-section {
+
+        min-height: auto;
+
+        padding: 30px 20px;
+
+    }
+
+    .logo-image img {
+
+        width: 220px;
+
+        height: 180px;
+
+    }
+
+    .mess-title {
+
+        font-size: 25px;
+
+    }
+
+    .detail-item {
+
+        font-size: 14px;
+
+        padding: 13px 15px;
+
+    }
+
+    .feedback-form {
+
+        padding: 25px 20px;
+
+    }
+
+    .feedback-form h1 {
+
+        font-size: 27px;
+
     }
 
     .stars span {
-        font-size: 34px;
+
+        font-size: 32px;
+
     }
 
-    .feedback-container h1 {
-        font-size: 25px;
+}
+
+
+/* SMALL MOBILE SCREEN */
+
+@media (max-width: 400px) {
+
+    .logo-image img {
+
+        width: 180px;
+
+        height: 150px;
+
     }
 
-    .feedback-section {
-        padding: 35px 15px;
+    .feedback-form {
+
+        padding: 20px 15px;
+
+    }
+
+    .detail-item {
+
+        gap: 10px;
+
+        font-size: 13px;
+
     }
 
 }
