@@ -78,6 +78,7 @@ body {
 
     gap: 28px;
     align-items: stretch;
+    
 }
 
 
@@ -329,6 +330,7 @@ body {
     margin-top: auto;
 
     transition: all 0.3s ease;
+    text-decoration: none;
 }
 
 .choose-btn:hover {
@@ -422,48 +424,6 @@ body {
 }
 
 
-
-
-/* =================================
-   FOOTER
-================================= */
-
-.footer {
-    background: #1d4433;
-
-    color: white;
-
-    text-align: center;
-
-    padding: 28px 20px 18px;
-}
-
-.footer-note {
-    font-size: 15px;
-    font-weight: 500;
-
-    margin-bottom: 20px;
-}
-
-.footer-note i {
-    color: #e6a34e;
-
-    margin-right: 8px;
-    font-size: 18px;
-}
-
-.footer-bottom {
-    border-top: 1px solid rgba(255,255,255,0.18);
-
-    padding-top: 16px;
-}
-
-.footer-bottom p {
-    font-size: 12px;
-    color: #d4dfd6;
-}
-
-
 /* =================================
    TABLET RESPONSIVE
 ================================= */
@@ -530,3 +490,165 @@ body {
 }
 
 
+
+/* Restaurant Advertisement */
+
+.restaurant-ads {
+    max-width: 1250px;
+    margin: 45px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+
+.restaurant-ad {
+    display: grid;
+   
+    grid-template-columns: 0.85fr 1.15fr;
+    min-height: 300px;
+
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+/* Subscription Theme */
+
+.subscription-ad {
+    background: #fff0dc;
+}
+
+.subscription-ad .ad-text {
+    background: #fff0dc;
+}
+
+.subscription-ad h2 {
+    color: #9b4d20;
+}
+
+/* Consumption Theme */
+
+.consumption-ad {
+    background: #e4f1e4;
+}
+
+.consumption-ad .ad-text {
+    background: #e4f1e4;
+}
+
+.consumption-ad h2 {
+    color: #24613b;
+}
+
+/* Advertisement Text */
+
+.ad-text {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.ad-tag {
+    color: #d17a20;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.ad-text h2 {
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.ad-text p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 450px;
+    margin-bottom: 22px;
+}
+
+/* Advertisement Button */
+
+.restaurant-ad-btn {
+    display: inline-block;
+    background: #d97924;
+    color: white;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.restaurant-ad-btn:hover {
+    background: #a94f16;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Food Image */
+
+.ad-image {
+    min-height: 300px;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.ad-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 100px;
+    
+  
+    /* object-fit: cover; */
+    object-position: center;
+    transition: 0.4s;
+}
+
+.restaurant-ad:hover .ad-image img {
+    transform: scale(1.06);
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+#subscription {
+    scroll-margin-top: 30px;
+}
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .restaurant-ad {
+        grid-template-columns: 1fr;
+        
+    }
+
+    .ad-text {
+        padding: 30px 25px;
+    }
+
+    .ad-text h2 {
+        font-size: 27px;
+    }
+
+    .ad-image {
+        min-height: 220px;
+        
+    }
+
+    .ad-image img {
+        min-height: 220px;
+    }
+}

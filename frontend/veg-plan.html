@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="plan.css">
      <link rel="stylesheet" href="index.css">
       <link rel="stylesheet" href="veg-plan.css">
+       
      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -29,239 +30,75 @@
 
 <body>
 
-     <!-- Start Navbar by Kiran -->
-<!-- Start of Changes in Navbar by pandurang -->
-
-   <nav class="navbar navbar-expand-lg navbar-light bg-light">
-  <div class="container-fluid">
-    <div class="logo">
-         <a class="navbar-brand" href="#">
-            <img src="assets/mess logo.png" alt="" width="160px" height="80px">
-        </a>
-        <div class="logo-text">
-            <h3>Annapurna Mess</h3>
-             <p>Homely taste, affectionate service</p>
-        </div>
-    </div>
-        <div class="search">
-        <form class="d-flex search-bar">
-                <input class="form-control me-2 " type="search" placeholder="Search" aria-label="Search">
-                <button class="btn btn-outline-success" type="submit">
-                Search
-               </button>
-            </form>
-        </div>
-     
+ <div id="header"></div>
    
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse " id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active menu" aria-current="page" href="#">Home</a>
-        </li><li class="nav-item">
-          <a class="nav-link active menu" aria-current="page" href="#">Menu</a>
-        </li><li class="nav-item"> 
-          <a class="nav-link active menu" aria-current="page" href="plan.html">Plans</a>
-        </li><li class="nav-item">
-          <a class="nav-link active menu" aria-current="page" href="#">Feedback</a>
-        </li>
-        
-            <li class="language-box">
- 
-            <select id="languageSelect" aria-label="Choose language">
- 
-                <option value="en">English</option>
- 
-                <option value="mr">मराठी</option>
- 
-                <option value="hi">हिन्दी</option>
- 
-            </select>
-         </li>
-            <li class="">
-            <a href="register.html" class="login">
-            
-                        <div class="login-icon">
-                        <i class="fa-solid fa-circle-user"></i>
-                        </div>
-            
-                        <span data-i18n="login">Login</span>
-            
-                    </a>
-
-            </li>
-       
-      </ul>
-          
-     
-    </div>
-  </div>
-</nav>
     <!-- Tiffin Plans Section -->
+<section class="plans-section">
+ 
+        <!-- <div class="ad-image">
+            <img src="./assets/Healthy Food, Happy You!.png" alt="Homemade Indian Thali">
+        </div>
 
-    <section class="plans-section">
-
-<div class="plan-category">
-    Subscription Plan
-</div>
+    </div>  -->
 
 <div class="plan-filter">
     <button class="filter-btn" id="vegBtn">Veg Plan</button>
-    <button class="filter-btn" id="nonVegBtn">Non Veg Plan</button>
+    <a href="Non-veg.html" class="filter-btn">Non Veg Plan</a>
 </div>
-        <div class="section-heading">
+       
+</div>
+<!-- VEG HERO SECTION -->
 
-            <span class="subtitle">
-                <i class="fa-solid fa-star"></i>
-                Our Special Plans
-            </span>
+<section class="veg-hero">
 
-            <h1>Choose Your Tiffin Plan</h1>
-            <p>
-                Delicious homemade food, made with love and served fresh every day.
-            </p>
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            🌿 Fresh & Homemade Food
+        </span>
+
+        <h1>
+            Taste The Goodness <br>
+            Of <span>Pure Veg Food!</span>
+        </h1>
+
+        <p>
+            Enjoy delicious homemade meals prepared with
+            fresh ingredients, love and traditional flavours.
+        </p>
+
+        <a href="#veg-menu" class="hero-btn">
+            Explore Our Menu
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <div class="hero-features">
+
+            <div>
+                <i class="fa-solid fa-leaf"></i>
+                <span>100% Veg</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-heart"></i>
+                <span>Homemade Taste</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-utensils"></i>
+                <span>Fresh Meals</span>
+            </div>
 
         </div>
 
-
-        <div class="plans-container">
-
-            <!-- Basic Plan -->
-
-           <div class="plan-card veg-plan">
-
-                <div class="plan-icon basic-icon">
-                    <i class="fa-solid fa-bowl-rice"></i>
-                </div>
-
-                <span class="plan-type">BASIC PLAN</span>
-
-                <h2>One Time Meal Veg</h2>
-
-                <h3>₹90 <small>/ day</small></h3>
-
-                <p class="plan-description">
-                    Perfect for your everyday lunch or dinner.
-                </p>
-<!-- 
-                <ul>
-                    <li>4 Fresh Chapatis</li>
-                    <li>2 Seasonal Vegetable Items</li>
-                    <li>Steamed Rice</li>
-                    <li>Fresh Salad</li>
-    
-                </ul> -->
-                <a href="register.html" class="choose-btn">
-                 Choose Plan
-                 </a>
-            </div>
-
-
-            <!-- Premium Plan -->
-
-            <div class="plan-card featured">
-
-                <div class="popular">
-                    <i class="fa-solid fa-crown"></i>
-                    MOST POPULAR
-                </div>
-
-                <div class="plan-icon premium-icon">
-                    <i class="fa-solid fa-utensils"></i>
-                </div>
-
-                <span class="plan-type">PREMIUM PLAN</span>
-
-                <h2>Two Time Meals Veg</h2>
-
-                <h3>₹170 <small>/ day</small></h3>
-
-                <p class="plan-description">
-                    Enjoy delicious meals throughout the day.
-                </p>
-
-                <!-- <ul>
-                    <li>Lunch & Dinner</li>
-                    <li>Different Daily Menu</li>
-                    <li>4 Fresh Chapatis Per Meal</li>
-                    <li>Seasonal Vegetable Dishes</li>
-   
-                </ul> -->
-                 <a href="register.html" class="choose-btn">
-                 Choose Plan
-                </a>
-
-            </div>
-
-
-            <!-- Monthly Plan -->
-
-            <div class="plan-card nonveg-plan">
-
-                <div class="plan-icon monthly-icon">
-                    <i class="fa-solid fa-calendar-check"></i>
-                </div>
-
-                <span class="plan-type">MONTHLY PLAN</span>
-
-                <h2>One Time Monthly Subscription</h2>
-
-                <h3>₹3,500 <small>/ month</small></h3>
-
-                <p class="plan-description">
-                    An affordable option for regular meals.
-                </p>
-
-                <!-- <ul>
-                    <li>Regular Tiffin Service</li>
-                    <li>Monthly Meal Planning</li>
-                   
-                   <li>Fresh Salad, Pickle & Papad</li>
-                   <li>Weekly Special Food</li>
-    
-                </ul> -->
-
-                <a href="register.html" class="choose-btn">
-                   Choose Plan
-                </a>
-
-            </div>
-
- <!-- TWO TIMe meal subscription plan -->
-
-<div class="plan-card nonveg-plan">
-    <div class="plan-icon monthly-icon">
-        <i class="fa-solid fa-bowl-food"></i>
     </div>
 
-    <span class="plan-type">MONTHLY PLAN</span>
+    <div class="hero-image">
+        <img src="./assets/VEG_IMG.jpg"
+             alt="Delicious Indian Vegetarian Thali">
+    </div>
 
-    <h2>Two Time Monthly Subscription</h2>
-
-    <h3>₹4,500 <small>/ month</small></h3>
-
-    <p class="plan-description">
-        Pay only for the meals you consume.
-    </p>
-
-    <!-- <ul>
-        <li>Order Meals Whenever Required</li>
-        <li>Veg and Non-Veg Options</li>
-        <li>Freshly Prepared Food</li>
-        <li>No Monthly Subscription</li>
-    </ul> -->
-
-    <a href="register.html" class="choose-btn">
-        Choose Plan
-    </a>
-
-</div>
-
-</div>
-<!-- Veg Food Gallery -->
+</section>
 
 <!-- Veg Food Gallery -->
 
@@ -277,48 +114,131 @@
         <div class="gallery-item">
             <img src="./assets/img4.jpeg" alt="Paneer Butter Masala">
             <h3>Paneer Butter Masala</h3>
+
+            <div class="food-order">
+            <p class="food-price"> ₹120</p>
+              <a href="register.html" class="order-now-btn">Order Now</a>
+           </div>
         </div>
 
         <div class="gallery-item">
             <img src="./assets/img2.jpeg" alt="Mix Veg">
             <h3>Mix Veg</h3>
+            <div class="food-order">
+            <p class="food-price"> ₹100</p>
+             <a href="register.html" class="order-now-btn">Order Now</a>
+            </div>
         </div>
 
         <div class="gallery-item">
             <img src="./assets/dal rice.jpg" alt="Dal Rice">
             <h3>Dal Rice</h3>
+            <div class="food-order">
+            <p class="food-price"> ₹80</p>
+             <a href="register.html" class="order-now-btn">Order Now</a>
+        </div>
         </div>
 
         <div class="gallery-item">
             <img src="./assets/img1.jpeg" alt="Chapati Bhaji">
             <h3>Chapati Bhaji</h3>
+            <div class="food-order">
+            <p class="food-price"> ₹90</p>
+                <a href="register.html" class="order-now-btn">Order Now</a>
+             </div>
+            
         </div>
 
         <div class="gallery-item">
             <img src="./assets/maharashtrian_thali.jpg" alt="Veg Thali">
             <h3>Veg Thali</h3>
+             <div class="food-order">
+            <p class="food-price"> ₹90</p>
+                <a href="register.html" class="order-now-btn">Order Now</a>
+             </div>
         </div>
+        
+    </div>
+</section>
+
+<!-- COLD DRINKS SECTION -->
+
+<section class="veg-gallery cold-drinks">
+
+    <div class="gallery-heading">
+        <span class="drink-tag">🥤 Refresh Yourself</span>
+
+        <h2>Cold Drinks & Refreshments</h2>
+
+        <p>Cool, fresh and refreshing drinks for every day!</p>
     </div>
 
+    <div class="gallery-container">
 
-    </section>
-
-
-    <!-- Footer -->
-
-    <footer class="footer">
-
-        <div class="footer-note">
-            <i class="fa-solid fa-heart"></i>
-            Fresh Food, Homemade Taste & Happiness Every Day!
+        <div class="gallery-item">
+            <img src="./assets/mango shake.jpeg" alt="Mango Shake">
+            <h3>Mango Shake</h3>
+            <div class="food-order">
+                <p class="food-price">₹60</p>
+                <a href="register.html" class="order-now-btn">Order Now</a>
+            </div>
         </div>
 
-        <div class="footer-bottom">
-            <p>© 2026 Annapurna Mess. All Rights Reserved.</p>
+        <div class="gallery-item">
+            <img src="./assets/sweet lassi.jpeg" alt="Sweet Lassi">
+            <h3>Sweet Lassi</h3>
+            <div class="food-order">
+                <p class="food-price">₹40</p>
+                <a href="register.html" class="order-now-btn">Order Now</a>
+            </div>
         </div>
 
-    </footer>
+        <!-- <div class="gallery-item">
+            <img src="./assets/chass.jpeg" alt="Masala Chaas">
+            <h3>Masala Chaas</h3>
+            <div class="food-order">
+                <p class="food-price">₹25</p>
+                <a href="register.html" class="order-now-btn">Order Now</a>
+            </div>
+        </div> -->
 
+        <div class="gallery-item">
+            <img src="./assets/lemon.jpeg" alt="Lemon Juice">
+            <h3>Fresh Lemon Juice</h3>
+            <div class="food-order">
+                <p class="food-price">₹30</p>
+                <a href="register.html" class="order-now-btn">Order Now</a>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="./assets/chocolate.png" alt="Chocolate Shake">
+            <h3>Chocolate Shake</h3>
+            <div class="food-order">
+                <p class="food-price">₹70</p>
+                <a href="register.html" class="order-now-btn">Order Now</a>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="./assets/waterlemon juise.jpeg" alt="Watermelon Juice">
+            <h3>Watermelon Juice</h3>
+            <div class="food-order">
+                <p class="food-price">₹40</p>
+                <a href="register.html" class="order-now-btn">Order Now</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+     <div id="footer"></div>
+       <script src="script.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
 <script src="language.js"></script>
 
