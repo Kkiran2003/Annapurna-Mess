@@ -1,0 +1,23 @@
+.am-menu { max-width: 1100px; margin: 30px auto; padding: 32px 24px; background: #fbf6ec; border-radius: 24px; font-family: "Mukta", Arial, sans-serif; }
+.am-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px; }
+.am-menu h2 { color: #14533a; font-size: clamp(26px, 4vw, 36px); }
+.am-menu select { padding: 10px 18px; border: 2px solid #14533a; border-radius: 30px; background: #fff; cursor: pointer; }
+
+.am-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 18px; margin: 24px 0; }
+.am-item { display: flex; flex-direction: column; justify-content: space-between; gap: 8px; background: #fff; padding: 20px; border-radius: 16px; border-top: 5px solid #198754; box-shadow: 0 4px 14px rgba(0,0,0,.08); transition: transform .25s, box-shadow .25s; }
+.am-item:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(0,0,0,.15); }
+.am-item.nonveg { border-top-color: #9e1b14; }
+.am-item h3 { font-size: 18px; color: #333; }
+.am-item p { font-size: 24px; font-weight: 700; color: #14533a; }
+
+.am-cart { background: #fff; padding: 24px; border-radius: 16px; border: 2px solid #e2a93b; box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+.am-cart ul { list-style: none; margin: 12px 0; padding: 0; max-height: 240px; overflow-y: auto; }
+.am-cart li { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px dashed #ddd; }
+.am-cart li button { border: 0; background: #fde8e6; color: #9e1b14; width: 28px; height: 28px; border-radius: 50%; cursor: pointer; }
+
+.am-btn { background: #14533a; color: #fff; border: 0; border-radius: 30px; padding: 10px 24px; margin-top: 10px; font-weight: 600; cursor: pointer; transition: background .25s; }
+.am-btn:hover { background: #e2a93b; color: #222; }
+.am-btn:disabled { opacity: .5; cursor: not-allowed; }
+
+#amPopup { margin: auto; padding: 32px; border: 0; border-top: 8px solid #e2a93b; border-radius: 20px; width: min(90%, 400px); text-align: center; }
+#amPopup::backdrop { background: rgba(0,0,0,.65); backdrop-filter: blur(4px); }

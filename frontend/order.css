@@ -1,0 +1,108 @@
+/* Developed by Pandurang */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+html { scroll-behavior: smooth; }
+body { background: linear-gradient(135deg, #eef7ec, #fff8e8); color: #17251a; min-height: 100vh; }
+
+header {
+    position: sticky; top: 0; z-index: 5;
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 18px; color: #fff;
+    background: linear-gradient(90deg, #05340d, #14752a);
+    box-shadow: 0 4px 14px rgba(5, 52, 13, .3);
+}
+header h1 { flex: 1; font-size: 21px; }
+header button { background: transparent; font-size: 24px; }
+header select { padding: 7px; border: none; border-radius: 20px; }
+header a {
+    color: #17251a; background: #ffc83d; text-decoration: none;
+    font-weight: bold; padding: 7px 14px; border-radius: 20px;
+}
+
+main {
+    display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 22px;
+    max-width: 1250px; margin: auto; padding: 20px;
+}
+
+input:not([type="radio"]) {
+    width: 100%; padding: 11px 13px; margin-bottom: 10px;
+    border: 1px solid #c5d5c3; border-radius: 8px; font-size: 14px; background: #fff;
+}
+input:focus, select:focus-visible, button:focus-visible { outline: 3px solid #ffc83d; }
+
+button {
+    padding: 9px 14px; border: none; border-radius: 8px;
+    background: #0d5f1e; color: #fff; font-weight: bold; cursor: pointer;
+}
+button:hover { filter: brightness(1.2); }
+
+#filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 16px; }
+#filters button { background: #fff; color: #0d5f1e; border: 1px solid #0d5f1e; border-radius: 20px; }
+#filters button.active { background: #0d5f1e; color: #fff; }
+
+#menu { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 14px; }
+.item {
+    display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    background: #fff; padding: 15px; border-radius: 14px;
+    border-top: 4px solid #ffc83d; box-shadow: 0 3px 10px rgba(23, 37, 26, .08);
+    transition: transform .2s, box-shadow .2s;
+}
+.item:hover { transform: translateY(-4px); box-shadow: 0 10px 22px rgba(23, 37, 26, .16); }
+.item span { color: #0d5f1e; font-size: 19px; font-weight: bold; }
+
+aside {
+    background: #fff; padding: 20px; border-radius: 16px; align-self: start;
+    position: sticky; top: 80px; max-height: calc(100vh - 100px); overflow-y: auto;
+    box-shadow: 0 8px 28px rgba(23, 37, 26, .12);
+}
+.row { display: flex; align-items: center; gap: 8px; padding: 9px 0; border-bottom: 1px dashed #d5e0d3; }
+.row span:first-child { flex: 1; }
+.row button { padding: 3px 10px; }
+.total { display: flex; justify-content: space-between; margin: 14px 0; font-size: 20px; }
+form h3 { margin: 16px 0 10px; color: #0d5f1e; }
+.two { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; }
+.pay {
+    display: flex; align-items: center; gap: 8px; cursor: pointer;
+    padding: 11px; margin-bottom: 8px; border: 1px solid #c5d5c3; border-radius: 8px;
+}
+.pay:has(input:checked) { border-color: #0d5f1e; background: #eaf5e8; }
+#orderForm button { width: 100%; padding: 14px; margin-top: 8px; font-size: 16px; }
+#message { margin-top: 12px; font-weight: bold; color: #0d5f1e; }
+
+@media (max-width: 780px) {
+    main { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+    aside { position: static; max-height: none; scroll-margin-top: 80px; }
+    header h1 { font-size: 17px; }
+}
+
+main.only { grid-template-columns: minmax(0, 560px); justify-content: center; }
+main.only aside { position: static; max-height: none; }
+
+#cartItems .row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 34px 28px 34px 64px;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 0;
+    border-bottom: 1px dashed #d5e0d3;
+}
+
+#cartItems .row button {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    margin: 0;
+    font-size: 18px;
+}
+
+#cartItems .row span {
+    text-align: center;
+}
+
+#cartItems .row span:first-child {
+    text-align: left;
+}
+
+#cartItems .row span:last-child {
+    text-align: right;
+    font-weight: bold;
+}

@@ -307,6 +307,15 @@ img {
     background-color: #116b40;
 }
 
+.anchor{
+    text-decoration: none;
+    color: white;
+}
+
+.anchor:hover{
+    color: white;
+    text-decoration: none;
+}
 
 /* =====================================
    FOOD CARD SECTION

@@ -1,3 +1,4 @@
+
 :root {
   --green: #14533a;
   --cream: #fbf6ec;
@@ -51,7 +52,7 @@ h2 { margin: 0; color: var(--green); font-size: 32px; }
 .card .time { color: var(--red); font-weight: 600; }
 .card .price { margin: 8px 0; color: var(--green); font-size: 40px; font-weight: 700; }
 
-button {
+.card button {
   min-height: 48px;
   border: 2px solid var(--green);
   border-radius: 10px;
@@ -60,10 +61,10 @@ button {
   font: 600 16px "Mukta", sans-serif;
   cursor: pointer;
 }
-.premium button,
-button:hover,
-button[aria-pressed="true"] { background: var(--green); color: #fff; }
-button:focus-visible { outline: 3px solid var(--turmeric); outline-offset: 3px; }
+.premium .card button,
+.card button:hover,
+.card button[aria-pressed="true"] { background: var(--green); color: #fff; }
+.card button:focus-visible { outline: 3px solid var(--turmeric); outline-offset: 3px; }
 .card.selected { box-shadow: 0 0 0 4px var(--green); }
 
 #details { padding: 24px; background: #f6e7c4; border-radius: 12px; color: #3a2a05; }
@@ -82,3 +83,4 @@ button:focus-visible { outline: 3px solid var(--turmeric); outline-offset: 3px; 
 .Subs1{
     color: red
 }
+

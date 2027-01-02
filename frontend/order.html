@@ -1,0 +1,72 @@
+<!-- Developed by Pandurang -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Now</title>
+    <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- Custom CSS -->
+<link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="order.css">
+</head>
+<body>
+    <div id="header"></div>
+    <header>
+        <button type="button" onclick="history.back()" aria-label="Go back">←</button>
+        <h1 data-t="title"></h1>
+        <select id="lang" aria-label="Language">
+            <option value="0">English</option>
+            <option value="1">हिंदी</option>
+            <option value="2">मराठी</option>
+        </select>
+        <a href="#cart">🛒 <span id="count">0</span></a>
+    </header>
+
+    <main>
+        <section>
+            <input type="search" id="search" data-ph="search">
+            <div id="filters"></div>
+            <div id="menu"></div>
+        </section>
+
+        <aside id="cart">
+            <h2 data-t="cart"></h2>
+            <div id="cartItems"></div>
+            <h3 class="total"><span data-t="total"></span><span>₹<b id="total">0</b></span></h3>
+
+            <form id="orderForm">
+                <h3 data-t="address"></h3>
+                <input id="name" data-ph="name" required>
+                <input type="tel" data-ph="mobile" pattern="[6-9][0-9]{9}" maxlength="10" required>
+                <input data-ph="house" required>
+                <input data-ph="street" required>
+                <input data-ph="road">
+                <input data-ph="landmark">
+                <div class="two">
+                    <input data-ph="city" required>
+                    <input data-ph="tehsil" required>
+                    <input data-ph="district" required>
+                    <input data-ph="state" required>
+                </div>
+                <input data-ph="pin" inputmode="numeric" pattern="[1-9][0-9]{5}" maxlength="6" required>
+
+                <h3 data-t="payment"></h3>
+                <label class="pay"><input type="radio" name="pay" value="cod" checked> 💵 <span data-t="cod"></span></label>
+                <label class="pay"><input type="radio" name="pay" value="upi"> 📱 <span data-t="upi"></span></label>
+                <label class="pay"><input type="radio" name="pay" value="card"> 💳 <span data-t="card"></span></label>
+                <label class="pay"><input type="radio" name="pay" value="net"> 🏦 <span data-t="net"></span></label>
+
+                <button type="submit" data-t="place"></button>
+            </form>
+            <p id="message" role="status"></p>
+        </aside>
+    </main>
+    <div id="footer"></div>
+    <script src="script.js"></script>
+    <script src="order.js"></script>
+</body>
+</html>

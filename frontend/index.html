@@ -36,7 +36,7 @@
 
             <h3 class="co-text4">Now near you</h3>
 
-            <button class="co-left-btn">Login Now</button>
+            <button class="co-left-btn"><a href="login.html" class="anchor">Login Now</a></button>
 
         </div>
 
@@ -62,7 +62,7 @@
 
             <h3 class="co-right-text4">Just a Click Away..!</h3>
 
-            <div class="right-btn"><button class="co-right-btn">Order Now</button></div>
+            <div class="right-btn"><button class="co-right-btn"><a href="order.html" class="anchor">Order Now</a></button></div>
 
         </div>
 
@@ -89,7 +89,7 @@
 
             <h3>₹120</h3>
 
-            <button>Order Now</button>
+            <button type="button" onclick="orderNow('Special Thali', 120)">Order Now</button>
 
         </div>
 
@@ -103,7 +103,7 @@
 
             <h3>₹120</h3>
 
-            <button>Order Now</button>
+            <button type="button" onclick="orderNow('Special Thali', 120)">Order Now</button>
 
         </div>
 
@@ -117,7 +117,7 @@
 
             <h3>₹120</h3>
 
-            <button>Order Now</button>
+            <button type="button" onclick="orderNow('Special Thali', 120)">Order Now</button>
 
         </div>
 
@@ -131,7 +131,7 @@
 
             <h3>₹120</h3>
 
-            <button>Order Now</button>
+            <button type="button" onclick="orderNow('Special Thali', 120)">Order Now</button>
 
         </div>
 
@@ -320,6 +320,17 @@
 
 <!-- Review Slider JS -->
  <script src="index.js"></script>
+
+<!-- Order Now Button JS -->
+ <script>
+function orderNow(name, price) {
+    const cart = JSON.parse(localStorage.getItem("cardCart") || "{}");
+    cart[name] = { price: price, qty: cart[name]?.qty || 1 };
+    localStorage.setItem("cardCart", JSON.stringify(cart));
+    window.location.href = "order.html#checkout";
+}
+}
+</script>
 
 </body>
 </html>
